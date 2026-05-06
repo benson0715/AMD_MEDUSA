@@ -1,0 +1,49 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug with JLink (Attach)",
+            "cwd": "${workspaceFolder}",
+            "executable": "./ecfw-zephyr/build/zephyr/zephyr.elf",
+            "request": "attach",
+            "type": "cortex-debug",
+            "servertype": "jlink",
+            "serverArgs": [],
+            "device": "Cortex-M4",
+            "interface": "swd",
+            "serialNumber": "",
+            "showDevDebugOutput": "raw",
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 4
+            },
+            "svdFile": "./ecfw-zephyr/boards/nuvoton/npcx498f.svd",
+            "toolchainPrefix": "arm-zephyr-eabi",
+            "serverArgs": ["-rtos", "${workspaceFolder}/ecfw-zephyr/libzephyr_rtos.so"]
+        },
+        {
+            "name": "Debug with JLink (Launch)",
+            "cwd": "${workspaceFolder}",
+            "executable": "./ecfw-zephyr/build/zephyr/zephyr.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "jlink",
+            "serverArgs": [],
+            "device": "Cortex-M4",
+            "interface": "swd",
+            "serialNumber": "",
+            "showDevDebugOutput": "raw",
+            "liveWatch": {
+                "enabled": true,
+                "samplesPerSecond": 4
+            },
+            "svdFile": "./ecfw-zephyr/boards/nuvoton/npcx498f.svd",
+            "toolchainPrefix": "arm-zephyr-eabi",
+            "serverArgs": ["-rtos", "${workspaceFolder}/ecfw-zephyr/libzephyr_rtos.so"]
+        }
+    ]
+}

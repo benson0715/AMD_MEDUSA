@@ -1,0 +1,5 @@
+{
+    "cortex-debug.armToolchainPrefix": "arm-zephyr-eabi",
+    "cortex-debug.armToolchainPath": "${userHome}/zephyr-sdk-0.15.2/arm-zephyr-eabi/bin",
+    "cortex-debug.variableUseNaturalFormat": true
+}
